@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Node
+node_modules/
+
+# Environment / secrets
+.env
+*.env
+secrets/
+*.pem
+*.key
+
+# Data artifacts & models
+*.pkl
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated plots / outputs
+*.png
+output/
+static/output/
+
+# Scratch / local
+scratchpad/
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+.trunk/
